@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<title>Ruiz &amp; Gutiérrez Abogados (vista previa)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Vista previa de la app para celular de Ruiz &amp; Gutiérrez Abogados. Personas inventadas: no agenda ni cobra.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:url" content="https://aruiz318.github.io/ruiz-gutierrez/">
+<meta property="og:title" content="App de Ruiz &amp; Gutiérrez Abogados">
+<meta property="og:description" content="Vista previa para tu celular. Personas inventadas: no agenda ni cobra.">
+<meta property="og:image" content="https://aruiz318.github.io/ruiz-gutierrez/portada.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#efede8">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ruiz &amp; Gutiérrez">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="icono-192.png">
+<link rel="apple-touch-icon" href="icono-180.png">
+<style>
+html,body{height:100%;margin:0;background:#efede8}
+body{overflow:hidden;display:flex;flex-direction:column;height:100vh;height:100dvh}
+#cinta{flex:none;box-sizing:border-box;height:28px;padding:0 12px;display:flex;align-items:center;justify-content:center;background:#efede8;color:#063664;font:600 13px/1 system-ui,-apple-system,sans-serif;white-space:nowrap}
+#root{flex:1;min-height:0;display:flex}
+#espera{position:fixed;inset:28px 0 0;display:grid;place-content:center;background:#063664;color:#d3dfeb;font:16px/1.5 system-ui,-apple-system,sans-serif}
+</style>
+</head>
+<body>
+<div id="cinta">Vista previa: no agenda ni cobra</div>
+<div id="espera">Abriendo la app</div>
+<div id="root"></div>
+<script src="app.js" onload="document.getElementById('espera').remove()" onerror="document.getElementById('espera').textContent='No cargó. Vuelve a abrir el enlace.'"></script>
+</body>
+</html>
