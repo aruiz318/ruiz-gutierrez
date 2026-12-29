@@ -26,13 +26,13 @@
 <style>
 html,body{height:100%;margin:0;background:#efede8}
 body{overflow:hidden;display:flex;flex-direction:column;height:100vh;height:100dvh}
-#cinta{flex:none;box-sizing:border-box;height:28px;padding:0 12px;display:flex;align-items:center;justify-content:center;background:#efede8;color:#063664;font:600 13px/1 system-ui,-apple-system,sans-serif;white-space:nowrap}
+#cinta{flex:none;box-sizing:border-box;height:28px;padding:0 12px;display:flex;align-items:center;justify-content:center;background:#efede8;color:#063664;font:600 clamp(11.5px,3.6vw,13px)/1 system-ui,-apple-system,sans-serif;white-space:nowrap}
 #root{flex:1;min-height:0;display:flex}
 #espera{position:fixed;inset:28px 0 0;display:grid;place-content:center;background:#063664;color:#d3dfeb;font:16px/1.5 system-ui,-apple-system,sans-serif}
 </style>
 </head>
 <body>
-<div id="cinta">Vista previa: no agenda ni cobra</div>
+<div id="cinta">Vista previa: no agenda, no cobra, no manda nada</div>
 <div id="espera">Abriendo la app</div>
 <div id="root"></div>
 <script src="app.js" onload="document.getElementById('espera').remove()" onerror="document.getElementById('espera').textContent='No cargó. Vuelve a abrir el enlace.'"></script>
